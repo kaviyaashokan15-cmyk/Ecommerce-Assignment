@@ -1,0 +1,88 @@
+2026-12-07 11:03:05.152 +05:30 [INF] Now listening on: https://localhost:7251
+2026-12-07 11:03:05.291 +05:30 [INF] Now listening on: http://localhost:5079
+2026-12-07 11:03:05.398 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 11:03:05.401 +05:30 [INF] Hosting environment: Development
+2026-12-07 11:03:05.402 +05:30 [INF] Content root path: C:\Users\NAVEENKUMAR T\.net\Demo_Project\StudentApi
+2026-12-07 11:03:26.587 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-07 11:03:26.587 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_vs/browserLink - null null
+2026-12-07 11:03:26.655 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 86.93ms
+2026-12-07 11:03:26.759 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_vs/browserLink - 200 null text/javascript; charset=UTF-8 195.4152ms
+2026-12-07 11:03:26.828 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - null null
+2026-12-07 11:03:27.028 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 199.9632ms
+2026-12-07 11:04:05.903 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/api/Students/2 - null null
+2026-12-07 11:04:05.961 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-07 11:04:06.006 +05:30 [INF] Route matched with {action = "GetStudentById", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudentById(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-07 11:04:06.053 +05:30 [INF] Student with ID 2 retrieved successfully.
+2026-12-07 11:04:06.068 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentApi.Models.Student'.
+2026-12-07 11:04:06.089 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudentById (StudentApi) in 69.6707ms
+2026-12-07 11:04:06.092 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-07 11:04:06.094 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/api/Students/2 - 200 null application/json; charset=utf-8 190.4129ms
+2026-12-07 11:04:16.677 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/api/Students/99 - null null
+2026-12-07 11:04:16.689 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-07 11:04:16.693 +05:30 [INF] Route matched with {action = "GetStudentById", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudentById(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-07 11:04:16.698 +05:30 [WRN] Student with ID 99 was not found.
+2026-12-07 11:04:16.709 +05:30 [INF] Executing NotFoundObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-07 11:04:16.722 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudentById (StudentApi) in 25.5423ms
+2026-12-07 11:04:16.727 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-07 11:04:16.729 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/api/Students/99 - 404 null application/json; charset=utf-8 52.4897ms
+2026-12-07 11:05:40.017 +05:30 [INF] Now listening on: https://localhost:7251
+2026-12-07 11:05:40.084 +05:30 [INF] Now listening on: http://localhost:5079
+2026-12-07 11:05:40.195 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 11:05:40.200 +05:30 [INF] Hosting environment: Development
+2026-12-07 11:05:40.204 +05:30 [INF] Content root path: C:\Users\NAVEENKUMAR T\.net\Demo_Project\StudentApi
+2026-12-07 11:05:53.449 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-07 11:05:53.449 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_vs/browserLink - null null
+2026-12-07 11:05:53.509 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 75.8865ms
+2026-12-07 11:05:53.601 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_vs/browserLink - 200 null text/javascript; charset=UTF-8 171.8215ms
+2026-12-07 11:05:53.668 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - null null
+2026-12-07 11:05:53.782 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Students/{id}" for actions - StudentApi.Controllers.StudentsController.GetStudentById (StudentApi), StudentApi.Controllers.StudentsController.GetStudentById (StudentApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-07 11:05:53.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 174.259ms
+2026-12-07 11:29:41.618 +05:30 [INF] Now listening on: https://localhost:7251
+2026-12-07 11:29:41.719 +05:30 [INF] Now listening on: http://localhost:5079
+2026-12-07 11:29:41.841 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 11:29:41.844 +05:30 [INF] Hosting environment: Development
+2026-12-07 11:29:41.846 +05:30 [INF] Content root path: C:\Users\NAVEENKUMAR T\.net\Demo_Project\StudentApi
+2026-12-07 11:29:55.950 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_vs/browserLink - null null
+2026-12-07 11:29:55.950 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-07 11:29:56.012 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 75.2591ms
+2026-12-07 11:29:56.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_vs/browserLink - 200 null text/javascript; charset=UTF-8 168.15ms
+2026-12-07 11:29:56.167 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - null null
+2026-12-07 11:29:56.271 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Students/{id}" for actions - StudentApi.Controllers.StudentsController.GetStudentById (StudentApi), StudentApi.Controllers.StudentsController.GetStudentById (StudentApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-07 11:29:56.301 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 134.3447ms
+2026-12-07 11:31:42.677 +05:30 [INF] Now listening on: https://localhost:7251
+2026-12-07 11:31:42.749 +05:30 [INF] Now listening on: http://localhost:5079
+2026-12-07 11:31:42.864 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 11:31:42.867 +05:30 [INF] Hosting environment: Development
+2026-12-07 11:31:42.869 +05:30 [INF] Content root path: C:\Users\NAVEENKUMAR T\.net\Demo_Project\StudentApi
+2026-12-07 11:31:53.967 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-07 11:31:53.966 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_vs/browserLink - null null
+2026-12-07 11:31:54.094 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_vs/browserLink - null null
+2026-12-07 11:31:54.094 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-07 11:31:54.117 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 169.5599ms
+2026-12-07 11:31:54.134 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 39.9398ms
+2026-12-07 11:31:54.253 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_vs/browserLink - 200 null text/javascript; charset=UTF-8 309.8145ms
+2026-12-07 11:31:54.258 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/_vs/browserLink - 200 null text/javascript; charset=UTF-8 163.7911ms
+2026-12-07 11:31:54.310 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - null null
+2026-12-07 11:31:54.424 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7251/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 113.5302ms

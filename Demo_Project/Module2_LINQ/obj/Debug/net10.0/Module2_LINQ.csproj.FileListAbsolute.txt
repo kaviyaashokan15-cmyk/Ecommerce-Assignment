@@ -1,0 +1,15 @@
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\bin\Debug\net10.0\Module2_LINQ.exe
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\bin\Debug\net10.0\Module2_LINQ.deps.json
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\bin\Debug\net10.0\Module2_LINQ.runtimeconfig.json
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\bin\Debug\net10.0\Module2_LINQ.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\bin\Debug\net10.0\Module2_LINQ.pdb
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.AssemblyInfoInputs.cache
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.AssemblyInfo.cs
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\refint\Module2_LINQ.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.pdb
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_LINQ.genruntimeconfig.cache
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\ref\Module2_LINQ.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\Module2_LINQ\obj\Debug\net10.0\Module2_.6061C75D.Up2Date

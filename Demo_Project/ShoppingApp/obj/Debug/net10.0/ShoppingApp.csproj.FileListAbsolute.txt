@@ -1,0 +1,12 @@
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\bin\Debug\net10.0\ShoppingApp.deps.json
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\bin\Debug\net10.0\ShoppingApp.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\bin\Debug\net10.0\ShoppingApp.pdb
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.AssemblyInfoInputs.cache
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.AssemblyInfo.cs
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.csproj.CoreCompileInputs.cache
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\refint\ShoppingApp.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ShoppingApp.pdb
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\ref\ShoppingApp.dll
+C:\Users\NAVEENKUMAR T\.net\Demo_Project\ShoppingApp\obj\Debug\net10.0\Shopping.B1597000.Up2Date

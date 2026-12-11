@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Module5_SQL/">
+    <File Path="queries.sql" />
+  </Folder>
+  <Project Path="Module1_OOPS/Module1_OOPS.csproj" />
+  <Project Path="Module2_LINQ/Module2_LINQ.csproj" Id="8087ee4a-6c93-427c-a261-b873e00581d9" />
+  <Project Path="ShoppingApp.Tests/ShoppingApp.Tests.csproj" Id="24daf305-4375-49a4-b99c-4a014b78ef37" />
+  <Project Path="ShoppingApp/ShoppingApp.csproj" Id="ee5b3953-6dd8-4165-bbfa-67581c9f9e7d" />
+  <Project Path="StudentApi/StudentApi.csproj" Id="18ed8382-49b2-402c-80d2-1ce6b67cfd5d" />
+</Solution>
